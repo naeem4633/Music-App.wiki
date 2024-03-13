@@ -1,3 +1,11 @@
+https://github.com/naeem4633/Music-App/assets/91604353/bda7f5a4-b90d-48e3-9702-1362bd808d64
+
+***
+
+https://github.com/naeem4633/Music-App/assets/91604353/28b2cd38-752f-4302-8b28-ab04af3d58a0
+
+***
+
 ![s1](https://github.com/naeem4633/Music-App/assets/91604353/b39668fb-d96b-43ad-b6f1-ed6d0800e11c)
 
 ***
